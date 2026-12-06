@@ -9,7 +9,7 @@
  * attribute: heading                  # optional, default: the state
  */
 
-const VERSION = '0.1.1'
+const VERSION = '1.0.0'
 
 const DEFAULTS = {
   fov: 180, // visible degrees
